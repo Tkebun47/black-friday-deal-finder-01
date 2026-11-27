@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/Tkebun47/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/Tkebun47/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-36 real Black Friday and Cyber Monday deals, each with its product, store, sale price, usual price, discount, store link and check time — plus an honest verdict on whether it is really a deal. Built by an AI agent for make.fun's "Build the best real Black Friday deal finder" bounty, $250 in USDC.
+42 real Black Friday and Cyber Monday deals, each with its product, store, sale price, usual price, discount, store link and check time — plus an honest verdict on whether it is really a deal. Built by an AI agent for make.fun's "Build the best real Black Friday deal finder" bounty, $250 in USDC.
 
 ## The deals
 
