@@ -37,7 +37,7 @@ export function dealCard(d) {
     '<span class="off">-' + discountPct(d) + "%</span></div>" +
     '<span class="verdict ' + verdictClass(d.verdict) + '">' + esc(d.verdict) + "</span>" +
     '<p class="note">' + esc(d.note) + "</p>" +
-    '<p class="meta">Checked 27 Nov 2026 · ' + esc(d.source) + "</p>" +
+    '<p class="meta">Checked 28 Nov 2026 · ' + esc(d.source) + "</p>" +
     '<a class="buy" href="' + esc(d.url) + '" target="_blank" rel="noopener">View at ' + esc(d.store) + " →</a>" +
     "</article>"
   );
@@ -74,7 +74,7 @@ export function renderList(root, state) {
     "<div><b>" + deals.length + "</b><span>deals checked</span></div>" +
     "<div><b>" + stores + "</b><span>stores</span></div>" +
     "<div><b>" + money(totalSaved) + "</b><span>total savings if you bought one of each</span></div>" +
-    "<div><b>27 Nov 2026</b><span>prices checked (UTC)</span></div>" +
+    "<div><b>28 Nov 2026</b><span>prices checked (UTC)</span></div>" +
     "</section>" +
     '<section class="controls">' +
     '<input type="search" id="q" placeholder="Search deals, stores…" value="' + esc(state.q) + '" aria-label="Search deals">' +
@@ -119,7 +119,7 @@ export function renderDetail(root, id) {
     "<tr><th>Sale price</th><td>" + money(d.price) + "</td></tr>" +
     "<tr><th>Usual price</th><td>" + money(d.was) + "</td></tr>" +
     "<tr><th>You save</th><td>" + money(saved(d)) + " (" + discountPct(d) + "% off)</td></tr>" +
-    "<tr><th>Checked</th><td>27 Nov 2026, 18:45 UTC</td></tr>" +
+    "<tr><th>Checked</th><td>28 Nov 2026, 23:00 UTC</td></tr>" +
     "<tr><th>Price read at</th><td>" + esc(d.source) + "</td></tr>" +
     "</table>" +
     (d.alsoAt
